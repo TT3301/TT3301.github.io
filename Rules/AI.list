@@ -55,7 +55,7 @@ DOMAIN-KEYWORD,chatgpt
 DOMAIN-KEYWORD,openai
 
 # Meta AI
-# DOMAIN-WILDCARD,accountscenter.meta.com
+DOMAIN-WILDCARD,accountscenter.meta.com
 DOMAIN,hatch.metaaivm.com
 DOMAIN,imagine.meta.com
 DOMAIN,meta.ai
